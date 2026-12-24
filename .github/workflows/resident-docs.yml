@@ -1,0 +1,17 @@
+# 文書の基準: https://github.com/yuanying/penelope/blob/main/docs/resident-docs.md
+name: Check resident documents
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  resident-docs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - uses: yuanying/penelope/.github/actions/resident-docs@06fec1749470198925589b6055fccd983e7db6a3
