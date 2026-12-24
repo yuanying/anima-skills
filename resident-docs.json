@@ -1,0 +1,10 @@
+{
+  "include": [
+    "skills/**/*.md"
+  ],
+  "limits": {
+    "skills/anima-prompt/SKILL.md": 6623,
+    "skills/illustrious-prompt/SKILL.md": 7235,
+    "skills/moss-prompt/SKILL.md": 5334
+  }
+}
